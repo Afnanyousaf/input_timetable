@@ -1,0 +1,25 @@
+Session ID,Course Name,Course Code,Teacher,Room,Student Group,Day,Start Time,End Time
+S0001,Data Structures,CS301,Miss Atika Islam,101,CS-2024,Tuesday,08:00,09:30
+S0002,Algorithms,CS302,Dr. Jamal,102,CS-2023,Monday,11:00,12:30
+S0003,Database Systems,CS303,Sir Asim Mansha,101,CS-2024,Monday,09:30,11:00
+S0004,Web Development,CS304,Sir Haroon,101,CS-2023,Monday,13:00,14:30
+S0005,Operating Systems,CS305,Miss Nadia Qureshi,103,CS-2024,Monday,08:00,09:30
+S0006,Computer Networks,CS306,Sir Ahmed,104,CS-2024,Wednesday,11:00,12:30
+S0007,Artificial Intelligence,CS401,Dr. Muhammad Asif,105,CS-2022,Monday,08:00,09:30
+S0008,Machine Learning,CS402,Miss Dua,106,CS-2021,Monday,09:30,11:00
+S0009,Software Engineering,CS307,Miss Zullatun Gul Khan,107,CS-2023,Thursday,11:00,12:30
+S0010,Compiler Design,CS308,Sir Khawar Iqbal,108,CS-2023,Friday,09:00,10:30
+S0011,Computer Graphics,CS309,Sir Khawar Iqbal,101,CS-2024,Monday,11:00,12:30
+S0012,Digital Logic Design,CS201,Miss Aisha Majid,109,CS-2025,Monday,14:00,15:30
+S0013,Microprocessors,CS202,Dr. Muhammad Asif,110,CS-2025,Tuesday,09:00,10:30
+S0014,Data Communication,CS310,Dr. Jamal,111,CS-2023,Tuesday,11:00,12:30
+S0015,Information Security,CS311,Miss Sadia,112,CS-2022,Wednesday,09:00,10:30
+S0016,Cloud Computing,CS403,Dr. Jamal,113,CS-2021,Wednesday,14:00,15:30
+S0017,Mobile App Development,CS312,Sir Haroon,114,CS-2023,Thursday,14:00,15:30
+S0018,Internet of Things,CS404,Miss Aisha Maryam,115,CS-2022,Thursday,16:00,17:30
+S0019,Blockchain Technology,CS405,Sir Naeem,116,CS-2021,Friday,11:00,12:30
+S0020,Quantum Computing,CS406,Dr. Asif,117,CS-2021,Friday,14:00,15:30
+S0021,Discrete Mathematics,MATH201,Dr. Jamal,201,CS-2024,Monday,14:00,15:30
+S0022,Linear Algebra,MATH202,Miss Yumna,202,CS-2023,Monday,16:00,17:30
+S0023,Probability Theory,MATH203,Dr. Jamal,203,CS-2024,Tuesday,16:00,17:30
+S0024,Calculus I,MATH101,Dr. Jamal,204,CS-2025,Wednesday,09:00,10:30

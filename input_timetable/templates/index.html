@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tayyaba Timetable Clash Detection</title>
+
+    <style>
+        body 
+        {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #e6d9ff, #ffd6e8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+        }
+
+        .card 
+        {
+            background: white;
+            width: 850px;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+        }
+
+        h1 
+        {
+            color: #7a3db8;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        h3
+        {
+            color: #c4458f;
+            text-align: center;
+            font-weight: normal;
+            margin-bottom: 30px;
+        }
+
+        input 
+        {
+            width: 100%;
+            padding: 14px;
+            border: 2px dashed #c9a3ff;
+            border-radius: 12px;
+            background: #faf7ff;
+        }
+
+        button
+        {
+            margin-top: 20px;
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(90deg, #b56cff, #ff77b7);
+            color: white;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover 
+        {
+            opacity: 0.9;
+        }
+
+        .summary 
+        {
+            margin-top: 35px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .summary div 
+        {
+            background: #f6edff;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #7a3db8;
+        }
+
+        .results 
+        {
+            margin-top: 30px;
+        }
+
+        .clash-card 
+        {
+            background: #fff0f8;
+            border-left: 6px solid #ff77b7;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .clash-card h4 
+        {
+            color: #7a3db8;
+            margin-bottom: 10px;
+        }
+
+        .session 
+        {
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 10px;
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        footer 
+        {
+            text-align: center;
+            margin-top: 25px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1> Tayyaba Timetable System</h1>
+    <h3>Clash Detection & Resolution</h3>
+
+    <form id="uploadForm">
+        <input type="file" name="file" required>
+        <button type="submit">🔍 Find Detection</button>
+    </form>
+
+    <div class="summary" id="summary"></div>
+    <div class="results" id="results"></div>
+
+    <footer>
+        Tayyaba University Scheduling System
+    </footer>
+</div>
+
+<script>
+document.getElementById("uploadForm").addEventListener("submit", async function(e)
+ {
+    e.preventDefault();
+
+    const formData = new FormData(this);
+
+    const response = await fetch("/upload", 
+    {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await response.json();
+
+    const summary = data.results.detect.clash_summary;
+    document.getElementById("summary").innerHTML = `
+        <div>Teacher Clashes<br>${summary.TEACHER_CLASH}</div>
+        <div>Room Clashes<br>${summary.ROOM_CLASH}</div>
+        <div>Student Group Clashes<br>${summary.STUDENT_GROUP_CLASH}</div>
+    `;
+    let html = "";
+    data.results.detect.clashes.forEach(c => 
+    {
+        html += `
+        <div class="clash-card">
+            <h4>⚠ ${c.type}</h4>
+            <p>${c.description}</p>
+        `;
+
+        c.sessions.forEach(s => {
+            html += `
+            <div class="session">
+                <b>${s.course}</b><br>
+                Group: ${s.group}<br>
+                Teacher: ${s.teacher}<br>
+                Room: ${s.room}<br>
+                Time: ${s.time}
+            </div>
+            `;
+        });
+
+        html += `</div>`;
+    });
+
+    document.getElementById("results").innerHTML = html;
+});
+</script>
+
+</body>
+</html>

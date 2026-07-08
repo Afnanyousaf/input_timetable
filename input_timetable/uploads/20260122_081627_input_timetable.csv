@@ -1,0 +1,25 @@
+Course Name,Course Code,Teacher,Room,Student Group,Day,Start Time,End Time
+Data Structures,CS301,Miss Atika Islam,101,CS-2024,Monday,09:00,10:30
+Algorithms,CS302,Dr. Jamal,102,CS-2023,Monday,09:00,10:30
+Database Systems,CS303,Sir Asim Mansha,101,CS-2024,Tuesday,14:00,15:30
+Web Development,CS304,Sir Haroon,101,CS-2023,Tuesday,14:00,15:30
+Operating Systems,CS305,Miss Nadia Qureshi,103,CS-2024,Wednesday,11:00,12:30
+Computer Networks,CS306,Sir Ahmed,104,CS-2024,Wednesday,11:00,12:30
+Artificial Intelligence,CS401,Dr. Muhammad Asif,105,CS-2022,Thursday,09:00,10:30
+Machine Learning,CS402,Miss Dua,106,CS-2021,Thursday,09:00,10:30
+Software Engineering,CS307,Miss Zullatun Gul Khan,107,CS-2023,Thursday,11:00,12:30
+Compiler Design,CS308,Sir Khawar Iqbal,108,CS-2023,Friday,09:00,10:30
+Computer Graphics,CS309,Sir Khawar Iqbal,101,CS-2024,Monday,11:00,12:30
+Digital Logic Design,CS201,Miss Aisha Majid,109,CS-2025,Monday,14:00,15:30
+Microprocessors,CS202,Dr. Muhammad Asif,110,CS-2025,Tuesday,09:00,10:30
+Data Communication,CS310,Dr. Jamal,111,CS-2023,Tuesday,11:00,12:30
+Information Security,CS311,Miss Sadia,112,CS-2022,Wednesday,09:00,10:30
+Cloud Computing,CS403,Dr. Jamal,113,CS-2021,Wednesday,14:00,15:30
+Mobile App Development,CS312,Sir Haroon,114,CS-2023,Thursday,14:00,15:30
+Internet of Things,CS404,Miss Aisha Maryam,115,CS-2022,Thursday,16:00,17:30
+Blockchain Technology,CS405,Sir Naeem ,116,CS-2021,Friday,11:00,12:30
+Quantum Computing,CS406,Dr. Asif,117,CS-2021,Friday,14:00,15:30
+Discrete Mathematics,MATH201,Dr. Jamal,201,CS-2024,Monday,14:00,15:30
+Linear Algebra,MATH202,Miss Yumna,202,CS-2023,Monday,16:00,17:30
+Probability Theory,MATH203,Dr. Jamal,203,CS-2024,Tuesday,16:00,17:30
+Calculus I,MATH101,Dr. Jamal,204,CS-2025,Wednesday,09:00,10:30
